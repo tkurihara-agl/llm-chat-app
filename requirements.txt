@@ -1,0 +1,16 @@
+# Backend - Web framework
+fastapi
+uvicorn[standard]
+
+# Backend - LLM
+ollama
+
+# Backend - File processing
+pandas
+pypdf
+opencv-python
+numpy
+
+# Frontend
+streamlit
+requests
