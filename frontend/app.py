@@ -15,7 +15,7 @@ def api_get(path: str) -> dict | list | None:
 
 def api_post(path: str, data: dict) -> dict | None:
     try:
-        res = requests.post(f"{API_BASE}{path}", json=data, timeout=120)
+        res = requests.post(f"{API_BASE}{path}", json=data, timeout=600)
         res.raise_for_status()
         return res.json()
     except Exception as e:
@@ -41,7 +41,7 @@ def api_upload(path: str, file_bytes: bytes, filename: str, message: str, use_se
                 "message": message,
                 "use_search": str(use_search).lower(),
             },
-            timeout=120
+            timeout=600
         )
         res.raise_for_status()
         return res.json()
